@@ -5,7 +5,7 @@
 Modularnie, czytelnie i gotowe do codziennej pracy.
 
 [![NixOS](https://img.shields.io/badge/NixOS-supported-5277C3?style=flat-square&logo=nixos&logoColor=white&labelColor=bla)](#-linux)
-[![License MIT](https://img.shields.io/badge/license-MIT-5277C3?style=flat-square&logo=nixos&logoColor=white&labelColor=2C3E66)](../LICENSE)
+[![License](https://img.shields.io/github/license/Kogut01/dotfiles?style=flat-square&color=A3BE8C)](../LICENSE)
 
 </div>
 
